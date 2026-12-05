@@ -1,0 +1,17 @@
+# Coq/Rocq build artifacts
+*.vo
+*.vok
+*.vos
+*.glob
+*.aux
+.*.aux
+.lia.cache
+# Lean
+.lake/
+# Isabelle
+output/
+mathlib-dependency/
+*.olean
+*.ilean
+.lake/
+__pycache__/

@@ -1,0 +1,61 @@
+{
+  "compiler": "The Rocq Prover, version 9.0.0\ncompiled with OCaml 4.14.1",
+  "declarations": {
+    "RadicalCore.abc_quality": [
+      "ClassicalDedekindReals.sig_forall_dec",
+      "FunctionalExtensionality.functional_extensionality_dep"
+    ],
+    "RadicalCore.abc_quality_nonneg": [
+      "ClassicalDedekindReals.sig_forall_dec",
+      "FunctionalExtensionality.functional_extensionality_dep"
+    ],
+    "RadicalCore.dvd_radical": [],
+    "RadicalCore.energy_resonance": [
+      "ClassicalDedekindReals.sig_forall_dec",
+      "ClassicalDedekindReals.sig_not_dec",
+      "Classical_Prop.classic",
+      "FunctionalExtensionality.functional_extensionality_dep"
+    ],
+    "RadicalCore.energy_resonance_nonneg": [
+      "ClassicalDedekindReals.sig_forall_dec",
+      "ClassicalDedekindReals.sig_not_dec",
+      "Classical_Prop.classic",
+      "FunctionalExtensionality.functional_extensionality_dep"
+    ],
+    "RadicalCore.in_prime_divisors": [],
+    "RadicalCore.mem_prime_divisors": [],
+    "RadicalCore.mem_prime_divisorsE": [],
+    "RadicalCore.prime_divisors": [],
+    "RadicalCore.prime_divisors_0": [],
+    "RadicalCore.prime_divisors_1": [],
+    "RadicalCore.prime_divisors_all_divide": [],
+    "RadicalCore.prime_divisors_all_gt1": [],
+    "RadicalCore.prime_divisors_all_pos": [],
+    "RadicalCore.prime_divisors_all_prime": [],
+    "RadicalCore.prime_divisors_coprime_mul": [],
+    "RadicalCore.prime_divisors_prime": [],
+    "RadicalCore.prime_divisors_prime_pow": [],
+    "RadicalCore.prime_divisors_radical": [],
+    "RadicalCore.prime_divisors_sorted": [],
+    "RadicalCore.prime_divisors_uniq": [],
+    "RadicalCore.prime_dvd_prod_primes": [],
+    "RadicalCore.prod_primes_div": [],
+    "RadicalCore.radical": [],
+    "RadicalCore.radical_1": [],
+    "RadicalCore.radical_divides": [],
+    "RadicalCore.radical_idempotent": [],
+    "RadicalCore.radical_is_square_free": [],
+    "RadicalCore.radical_le": [],
+    "RadicalCore.radical_multiplicative": [],
+    "RadicalCore.radical_pos": [],
+    "RadicalCore.radical_prime": [],
+    "RadicalCore.radical_prime_pow": [],
+    "RadicalCore.radical_product_bound": [],
+    "RadicalCore.radical_zero": [],
+    "RadicalCore.square_free": []
+  },
+  "source_sha256": {
+    "RadicalCore": "19b67fd964751a87392a17a48a448ca22c35d8aa66a85d548b420041d8e47034"
+  },
+  "status": "passed"
+}

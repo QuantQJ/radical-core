@@ -1,0 +1,592 @@
+$ coqc --version
+The Rocq Prover, version 9.0.0
+compiled with OCaml 4.14.1
+$ coqc RadicalCore.v
+File "./RadicalCore.v", line 12, characters 0-43:
+Warning: Library File mathcomp.ssreflect.all_ssreflect is deprecated
+since mathcomp 2.5.0. Use 'all_boot' and/or 'all_order' instead.
+[deprecated-library-file-since-mathcomp-2.5.0,deprecated-since-mathcomp-2.5.0,deprecated-library-file,deprecated,default]
+File "./RadicalCore.v", line 12, characters 0-43:
+Warning: Notation "_ + _" was already used in scope nat_scope.
+[notation-overridden,parsing,default]
+File "./RadicalCore.v", line 12, characters 0-43:
+Warning: Notation "_ - _" was already used in scope nat_scope.
+[notation-overridden,parsing,default]
+File "./RadicalCore.v", line 12, characters 0-43:
+Warning: Notation "_ <= _" was already used in scope nat_scope.
+[notation-overridden,parsing,default]
+File "./RadicalCore.v", line 12, characters 0-43:
+Warning: Notation "_ < _" was already used in scope nat_scope.
+[notation-overridden,parsing,default]
+File "./RadicalCore.v", line 12, characters 0-43:
+Warning: Notation "_ >= _" was already used in scope nat_scope.
+[notation-overridden,parsing,default]
+File "./RadicalCore.v", line 12, characters 0-43:
+Warning: Notation "_ > _" was already used in scope nat_scope.
+[notation-overridden,parsing,default]
+File "./RadicalCore.v", line 12, characters 0-43:
+Warning: Notation "_ <= _ <= _" was already used in scope nat_scope.
+[notation-overridden,parsing,default]
+File "./RadicalCore.v", line 12, characters 0-43:
+Warning: Notation "_ < _ <= _" was already used in scope nat_scope.
+[notation-overridden,parsing,default]
+File "./RadicalCore.v", line 12, characters 0-43:
+Warning: Notation "_ <= _ < _" was already used in scope nat_scope.
+[notation-overridden,parsing,default]
+File "./RadicalCore.v", line 12, characters 0-43:
+Warning: Notation "_ < _ < _" was already used in scope nat_scope.
+[notation-overridden,parsing,default]
+File "./RadicalCore.v", line 12, characters 0-43:
+Warning: Notation "_ * _" was already used in scope nat_scope.
+[notation-overridden,parsing,default]
+File "./RadicalCore.v", line 12, characters 0-43:
+Warning: Notation "_ ^ _" was already used in scope nat_scope.
+[notation-overridden,parsing,default]
+File "./RadicalCore.v", line 12, characters 0-43:
+Warning: Notation "\min^d_ ( _ < _ ) _" was already used in scope
+order_scope. [notation-overridden,parsing,default]
+File "./RadicalCore.v", line 12, characters 0-43:
+Warning: Notation "\max^d_ ( _ < _ ) _" was already used in scope
+order_scope. [notation-overridden,parsing,default]
+$ coqc AssumptionAudit.v
+File "./AssumptionAudit.v", line 2, characters 0-70:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 2, characters 0-70:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 2, characters 0-70:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 3, characters 0-63:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 3, characters 0-63:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 3, characters 0-63:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 4, characters 0-75:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 4, characters 0-75:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 4, characters 0-75:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 5, characters 0-77:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 5, characters 0-77:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 5, characters 0-77:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 6, characters 0-74:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 6, characters 0-74:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 6, characters 0-74:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 7, characters 0-75:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 7, characters 0-75:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 7, characters 0-75:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 8, characters 0-80:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 8, characters 0-80:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 8, characters 0-80:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 9, characters 0-81:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 9, characters 0-81:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 9, characters 0-81:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 10, characters 0-78:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 10, characters 0-78:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 10, characters 0-78:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 11, characters 0-78:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 11, characters 0-78:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 11, characters 0-78:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 12, characters 0-73:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 12, characters 0-73:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 12, characters 0-73:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 13, characters 0-73:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 13, characters 0-73:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 13, characters 0-73:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 14, characters 0-74:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 14, characters 0-74:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 14, characters 0-74:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 15, characters 0-81:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 15, characters 0-81:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 15, characters 0-81:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 16, characters 0-77:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 16, characters 0-77:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 16, characters 0-77:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 17, characters 0-69:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 17, characters 0-69:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 17, characters 0-69:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 18, characters 0-66:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 18, characters 0-66:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 18, characters 0-66:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 19, characters 0-70:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 19, characters 0-70:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 19, characters 0-70:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 20, characters 0-78:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 20, characters 0-78:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 20, characters 0-78:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 21, characters 0-72:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 21, characters 0-72:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 21, characters 0-72:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 22, characters 0-72:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 22, characters 0-72:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 22, characters 0-72:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 23, characters 0-68:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 23, characters 0-68:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 23, characters 0-68:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 24, characters 0-67:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 24, characters 0-67:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 24, characters 0-67:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 25, characters 0-68:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 25, characters 0-68:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 25, characters 0-68:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 26, characters 0-79:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 26, characters 0-79:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 26, characters 0-79:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 27, characters 0-75:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 27, characters 0-75:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 27, characters 0-75:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 28, characters 0-83:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 28, characters 0-83:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 28, characters 0-83:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 29, characters 0-79:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 29, characters 0-79:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 29, characters 0-79:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 30, characters 0-74:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 30, characters 0-74:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 30, characters 0-74:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 31, characters 0-78:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 31, characters 0-78:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 31, characters 0-78:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 32, characters 0-73:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 32, characters 0-73:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 32, characters 0-73:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 33, characters 0-80:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 33, characters 0-80:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 33, characters 0-80:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 34, characters 0-68:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 34, characters 0-68:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 34, characters 0-68:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 35, characters 0-75:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 35, characters 0-75:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 35, characters 0-75:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 36, characters 0-68:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 36, characters 0-68:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 36, characters 0-68:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 37, characters 0-79:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 37, characters 0-79:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+File "./AssumptionAudit.v", line 37, characters 0-79:
+Warning: Output directory is unset, using
+"/private/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/radical-coq-ocni6b7k".
+Use command line option "-output-directory to set a default directory.
+[default-output-directory,filesystem,default]
+$ coqchk -silent RadicalCore

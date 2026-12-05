@@ -1,0 +1,14 @@
+Require Import RadicalCore.
+Print Assumptions radical_zero.
+Print Assumptions radical_1.
+Print Assumptions radical_prime.
+Print Assumptions radical_divides.
+Print Assumptions radical_pos.
+Print Assumptions radical_le.
+Print Assumptions radical_idempotent.
+Print Assumptions radical_multiplicative.
+Print Assumptions radical_prime_pow.
+Print Assumptions radical_product_bound.
+Print Assumptions energy_resonance_nonneg.
+Print Assumptions abc_quality_nonneg.
+Print Assumptions radical_is_square_free.

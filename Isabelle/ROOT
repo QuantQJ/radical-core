@@ -1,0 +1,5 @@
+session RadicalCoreRecheck = "HOL-Number_Theory" +
+  options [document = false]
+  theories
+    RadicalCore
+    RadicalCoreAudit
